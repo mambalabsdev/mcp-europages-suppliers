@@ -214,7 +214,7 @@ server.registerTool(
       "Search Europages, the European B2B directory, for suppliers by product keyword and country. Returns one row per company with name, address, website, employee band, founding year, business type, and description; with company details on, also phone, VAT ID, product keywords, and coordinates.",
     annotations: {
       title: "Find Europages suppliers",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
