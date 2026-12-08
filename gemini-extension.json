@@ -1,0 +1,25 @@
+{
+  "name": "mcp-europages-suppliers",
+  "version": "1.0.4",
+  "description": "MCP server for Europages Suppliers: B2B suppliers by product keyword and country from Europages.",
+  "mcpServers": {
+    "mcp-europages-suppliers": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-europages-suppliers"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
