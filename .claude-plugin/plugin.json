@@ -1,0 +1,50 @@
+{
+  "name": "mamba-europages-suppliers",
+  "displayName": "Europages Suppliers",
+  "version": "1.0.4",
+  "description": "MCP server for Europages Suppliers: B2B suppliers by product keyword and country from Europages.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/europages-suppliers",
+  "repository": "https://github.com/mambalabsdev/mcp-europages-suppliers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "europages",
+    "b2b",
+    "suppliers",
+    "manufacturers",
+    "lead-generation",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/europages-suppliers",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-europages-suppliers/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-europages-suppliers": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-europages-suppliers@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
